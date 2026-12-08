@@ -2,6 +2,10 @@
 
 EduBot is an age-adaptive learning studio. Learners can ask for an explanation, practise with a graded question, or build a study plan. LangGraph assigns the work to specialist agents and screens the final answer before the browser displays it.
 
+## Public showcase
+
+[Project overview](https://jsmboli.github.io/eduagents/) and [Example Run Explorer](https://jsmboli.github.io/eduagents/runs.html). Compare recorded explanations and study plans, see how EduBot displays screened content, and try a browser replay based on the automated quiz test. The static showcase uses public example files and makes no live model requests.
+
 ## Run locally
 
 Use Python 3.11, Node.js 22 or later, and a [Groq API key](https://console.groq.com/keys). Run these commands from the EduAgents repository root, the folder that contains `backend/` and `frontend/`.
